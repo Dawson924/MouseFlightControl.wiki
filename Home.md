@@ -1,4 +1,4 @@
-#### Welcome to the MouseFlightControl wiki!
+**Welcome to the MouseFlightControl wiki!**
 
 ## Usage
 
